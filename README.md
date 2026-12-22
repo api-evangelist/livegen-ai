@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LiveGen is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://livegen.ai/
+LiveGen provides real‑time AI video filters for live streamers. Viewers can trigger AI‑generated looks, outfits or scenes via Bits, Channel Points, subscriptions, raids, tips or KICK donations. The service runs in the browser, streams video through WebRTC to the cloud, and outputs the result to OBS via a window capture. It supports Twitch, Kick, YouTube (beta) and other platforms, offering both live interactive filters and offline video task APIs through a Web SDK.
+
+**Areas:** Company · AI · Video · Streaming · WebSDK · RealTime
+
+## LiveGen on APIs.io
+
+Everything profiled for LiveGen is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/livegen-ai/](https://apis.io/providers/livegen-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [LiveGen API](https://apis.io/apis/livegen-ai/livegen-api/) — LiveGen API provides real‑time AI video generation and offline video task endpoints via a Web SDK. Documentation is at https://livegen.ai/developers/docs.
+- [LiveGen API](https://apis.io/apis/livegen-ai/livegen-ai-api/) — LiveGen API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-21); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1ModelsResponse](https://apis.io/schemas/livegen-ai/livegen-ai-get-v1-models-response/)
+- [GetV1UsageResponse](https://apis.io/schemas/livegen-ai/livegen-ai-get-v1-usage-response/)
+- [GetV1VideosResponse](https://apis.io/schemas/livegen-ai/livegen-ai-get-v1-videos-response/)
+- [GetV1VideosVid9E1C4B7A2D8F5E3C0A6B1D4FResponse](https://apis.io/schemas/livegen-ai/livegen-ai-get-v1-videos-vid9-e1-c4-b7-a2-d8-f5-e3-c0-a6-b1-d4-fresponse/)
+- [PostV1FilesResponse](https://apis.io/schemas/livegen-ai/livegen-ai-post-v1-files-response/)
+- [PostV1VideosResponse](https://apis.io/schemas/livegen-ai/livegen-ai-post-v1-videos-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Livegen Ai Context](https://apis.io/jsonld/livegen-ai/livegen-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [LiveGen API Rules](https://apis.io/rules/livegen-ai/livegen-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [LiveGen Authentication](https://apis.io/security/livegen-ai/livegen-ai-authentication/)
+- [LiveGen Domain Security](https://apis.io/security/livegen-ai/livegen-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [LiveGen Plans Pricing](https://apis.io/plans/livegen-ai/livegen-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://livegen.ai/)
+- [Documentation](https://livegen.ai/developers/docs)
+- [Getting started](https://livegen.ai/developers/docs/quickstart)
+- [Pricing](https://livegen.ai/pricing)
+- [Blog](https://livegen.ai/blog/)
+- [Terms of service](https://livegen.ai/terms)
+- [Privacy policy](https://livegen.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 52.5** — developing · rubric 0.27.0 · scored 2026-12-21
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 56.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 60.0 |
+
+**Agent readiness 21.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/livegen-ai/](https://apis.io/providers/livegen-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LiveGen: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/livegen-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
